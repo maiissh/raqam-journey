@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رحلة الأرقام</title>
+<meta name="description" content="لعبة صفّية تفاعلية في الرياضيات لطلاب الصفين التاسع والعاشر: اثنتا عشرة محطة من الألغاز، 20 سؤالًا في كل محطة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="deco" aria-hidden="true"><span style="top:8%;right:4%">+</span><span style="top:46%;left:2%;animation-delay:-4s">÷</span><span style="bottom:4%;right:30%;animation-delay:-8s">×</span><span style="top:22%;left:38%;animation-delay:-2s">=</span><span style="bottom:18%;left:24%;animation-delay:-6s">%</span></div>
+<div class="app" id="app">
+<header class="top">
+  <button class="logo" data-a="go" data-v="home" aria-label="رحلة الأرقام: خريطة المحطات"><svg viewBox="0 0 100 100" aria-hidden="true"><rect x="8" y="40" width="50" height="50" rx="16" fill="#FF5C9D"/><circle cx="66" cy="38" r="26" fill="#3AA8FF"/><path d="M30 8 Q33 8 35 11 L52 40 Q54 46 47 46 H13 Q6 46 8 40 L25 11 Q27 8 30 8Z" fill="#FFC83D"/><circle cx="27" cy="66" r="4" fill="#fff"/><circle cx="40" cy="66" r="4" fill="#fff"/><path d="M27 76 Q33.5 82 40 76" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg><b>رحلة الأرقام</b></button>
+  <div style="flex:1"></div>
+  <div class="tools">
+    <div class="timer" id="timer" role="timer" aria-label="المؤقّت">
+      <button class="tb tgo" id="tplay" data-a="tplay" aria-label="تشغيل المؤقّت"></button>
+      <button class="tout" id="tout" data-a="tmenu" aria-label="اختيار مدة المؤقّت" aria-expanded="false">10:00</button>
+      <button class="tb" data-a="treset" aria-label="إعادة المؤقّت" id="trst"></button>
+      <div class="tpop" id="tpop" hidden><p>مدة المؤقّت بالدقائق</p></div>
+    </div>
+    <button class="ibtn" data-a="undo" id="bundo" aria-label="تراجع عن آخر تغيير في النقاط" title="تراجع"></button>
+    <button class="ibtn" data-a="teams" id="bteams" aria-label="الفرق" title="الفرق"></button>
+    <button class="ibtn" data-a="look" id="blook" aria-label="الألوان" title="الألوان"></button>
+    <button class="ibtn" data-a="fs" id="bfs" aria-label="ملء الشاشة" title="ملء الشاشة"></button>
+  </div>
+</header>
+<nav class="tabs" id="tabs" aria-label="المحطات"></nav>
+<section class="score" id="score" aria-label="نقاط الفرق"></section>
+<main class="stage" id="stage"></main>
+</div>
+<div class="dlg" id="dlg" hidden></div>
+<script src="v2.js"></script>
+<script src="app1.js"></script>
+<script src="app2.js"></script>
+<script src="app3.js"></script>
+</body>
+</html>
